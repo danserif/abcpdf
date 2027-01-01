@@ -1,5 +1,7 @@
 # ABC.PDF
 
+![An invoice from Ada Lovelace to Charles Babbage, made with ABC.PDF](abcpdf.png)
+
 A minimal invoice generator that runs in your browser.
 
 A) Add your details.\
