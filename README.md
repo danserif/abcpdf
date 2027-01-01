@@ -57,7 +57,7 @@ The preview and the PDF are separate layouts, so change both: section 6 of `abcp
 
 ## Credits
 
-Built by [Dan Newman](https://dan.newman.is) and Claude Code.
+Designed by [Dan Newman](https://dan.newman.is) and built with Claude Code.
 
 - [Commit Mono](https://commitmono.com) by Eigil Nikolajsen (SIL Open Font License, see `fonts/LICENSE-OFL.txt`)
 - [pdfmake](https://github.com/bpampuch/pdfmake) (MIT)
