@@ -1,0 +1,9 @@
+.DS_Store
+
+# Private: notes, and the script that builds this from the website version
+CLAUDE.md
+.claude/
+_build/
+
+# Backups (client and bank details)
+abcpdf-invoices-*.json

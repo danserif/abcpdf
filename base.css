@@ -1,0 +1,311 @@
+/* ABC.PDF — fonts, colours, reset and utilities. The app itself is in abcpdf.css. */
+
+@font-face {
+	font-family: "Commit Mono";
+	src: url("fonts/commit-mono-regular.woff2") format("woff2");
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+}
+
+@font-face {
+	font-family: "Commit Mono";
+	src: url("fonts/commit-mono-bold.woff2") format("woff2");
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Commit Mono";
+	src: url("fonts/commit-mono-italic.woff2") format("woff2");
+	font-weight: normal;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Commit Mono";
+	src: url("fonts/commit-mono-bold-italic.woff2") format("woff2");
+	font-weight: bold;
+	font-style: italic;
+	font-display: swap;
+}
+
+:root {
+	--color-bg: #000000;
+	--color-text: #ffffff;
+	--color-border: #1a1a1a;
+	--opacity-15: rgba(255, 255, 255, 0.15);
+	--opacity-25: rgba(255, 255, 255, 0.25);
+	--opacity-50: rgba(255, 255, 255, 0.5);
+	--opacity-75: rgba(255, 255, 255, 0.75);
+	--opacity-90: rgba(255, 255, 255, 0.9);
+	--gap-section: 16px;
+	--max-width: 2880px;
+	--padding-x: 60px;
+	--link-hover-opacity: 0.5;
+}
+
+:root.light-mode {
+	--color-bg: #ffffff;
+	--color-text: #000000;
+	--color-border: #e5e5e5;
+	--opacity-15: rgba(0, 0, 0, 0.15);
+	--opacity-25: rgba(0, 0, 0, 0.25);
+	--opacity-50: rgba(0, 0, 0, 0.5);
+	--opacity-75: rgba(0, 0, 0, 0.75);
+	--opacity-90: rgba(0, 0, 0, 0.9);
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	line-height: 1.15;
+	-webkit-text-size-adjust: 100%;
+	-moz-tab-size: 4;
+	tab-size: 4;
+	scroll-behavior: smooth;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+	-webkit-font-feature-settings: 'kern';
+	-moz-font-feature-settings: 'kern';
+	-moz-font-feature-settings: 'kern=1';
+	-webkit-font-kerning: normal;
+	-moz-font-kerning: normal;
+	font-feature-settings: 'kern';
+	font-kerning: normal;
+}
+
+body {
+	margin: 0 auto;
+	line-height: 1.6;
+	color: var(--color-text);
+	font-size: 12px;
+	font-family: "Commit Mono", monospace;
+	max-width: 100%;
+	background-color: var(--color-bg);
+}
+
+::selection {
+	background-color: var(--opacity-50);
+	color: var(--color-bg);
+}
+
+::-moz-selection {
+	background-color: var(--opacity-50);
+	color: var(--color-bg);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+ul,
+ol {
+	list-style: none;
+}
+
+a {
+	color: inherit;
+	text-decoration: inherit;
+	cursor: pointer;
+}
+
+a * {
+	cursor: inherit;
+}
+
+a:hover {
+	opacity: var(--link-hover-opacity);
+}
+
+a:hover :is(.opacity-15, .opacity-25, .opacity-35, .opacity-50, .opacity-75, .opacity-90) {
+	opacity: 1;
+}
+
+a.underline,
+.underline {
+	text-decoration: underline;
+	text-underline-position: from-font;
+	text-underline-offset: 3px;
+	text-decoration-skip-ink: auto;
+}
+
+button,
+input,
+select,
+textarea {
+	font-family: inherit;
+	font-size: 100%;
+	line-height: 1.15;
+	margin: 0;
+}
+
+button,
+select {
+	text-transform: none;
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+	-webkit-appearance: button;
+	appearance: button;
+}
+
+img,
+svg {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+pre,
+code {
+	font-family: "Commit Mono", monospace;
+	white-space: pre-wrap;
+	word-wrap: break-word;
+}
+
+.mono {
+	font-family: "Commit Mono", monospace;
+}
+
+.mono.small {
+	font-size: 12px;
+	line-height: 18px;
+}
+
+.opacity-15 {
+	opacity: 0.15;
+}
+
+.opacity-25 {
+	opacity: 0.25;
+}
+
+.opacity-50 {
+	opacity: 0.5;
+}
+
+.opacity-75 {
+	opacity: 0.75;
+}
+
+*:focus-visible {
+	outline: 2px solid var(--opacity-50);
+	outline-offset: 2px;
+}
+
+.page {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.page-content {
+	flex: 1 0 auto;
+}
+
+.info {
+	max-width: var(--max-width);
+	margin: 0 auto;
+	padding: 0 var(--padding-x);
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.label {
+	color: var(--opacity-50);
+}
+
+.page .opacity-15 {
+	color: var(--opacity-15);
+	opacity: 1;
+}
+
+.page .opacity-25 {
+	color: var(--opacity-25);
+	opacity: 1;
+}
+
+.page .opacity-50 {
+	color: var(--opacity-50);
+	opacity: 1;
+}
+
+.page .opacity-75 {
+	color: var(--opacity-75);
+	opacity: 1;
+}
+
+.page a.opacity-15:hover,
+.page a.opacity-25:hover,
+.page a.opacity-50:hover,
+.page a.opacity-75:hover {
+	opacity: var(--link-hover-opacity);
+}
+
+.section-label {
+	font-family: "Commit Mono", monospace;
+	text-transform: uppercase;
+	font-size: 12px;
+	line-height: 22px;
+	color: var(--opacity-25);
+}
+
+.mode-light,
+.mode-dark {
+	color: var(--opacity-50);
+}
+
+@media only screen and (max-width: 2660px) {
+	:root {
+		--padding-x: 3rem;
+	}
+
+	body {
+		max-width: 1840px;
+	}
+}
+
+@media only screen and (max-width: 1640px) {
+	:root {
+		--padding-x: 2rem;
+	}
+
+	body {
+		max-width: 1200px;
+	}
+}
+
+@media only screen and (max-width: 1080px) {
+	:root {
+		--padding-x: 1.5rem;
+	}
+}
+
+.page-content {
+	padding-bottom: 3rem;
+}
+
+@media print {
+	.page-content {
+		padding: 0 !important;
+	}
+}
