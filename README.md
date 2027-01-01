@@ -35,7 +35,7 @@ Invoices and settings are saved in your browser, on your device. There's no acco
 - **Status:** mark invoices as draft, sent, or paid
 - **Totals:** tax and discounts applied to the invoice
 - **Currencies:** USD, NZD, AUD, EUR, GBP, and CAD
-- **Notes:** Markdown for bold, lists, and links
+- **Notes:** Markdown for bold, lists, links, and code
 - **Footer:** your initials and contact details on every invoice
 - **PDF colour:** white or black
 - **Dark and light mode:** in the menu, or press `M`
