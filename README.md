@@ -1,6 +1,10 @@
 # ABC.PDF
 
-A minimal invoice generator that runs in your browser. A) Add your details. B) Bill your work. C) Export a PDF.
+A minimal invoice generator that runs in your browser.
+
+A) Add your details.\
+B) Bill your work.\
+C) Export a PDF.
 
 Try it at [dan.newman.is/building/abcpdf](https://dan.newman.is/building/abcpdf/).
 
@@ -14,25 +18,27 @@ ABC.PDF is a folder of static files, so it runs on any web host. Upload the fold
 
 To use GitHub Pages, fork this repo, then go to **Settings → Pages** and deploy from the `main` branch.
 
-Everyone who visits gets their own invoices, saved in their own browser. You can't see theirs, and they can't see yours.
+Everyone who visits ABC.PDF gets their own invoices, saved in their own browser. You can't see theirs, and they can't see yours.
 
 ## Your data
 
 Invoices and settings are saved in your browser, on your device. There's no account and no server.
 
 - **Back up:** open **Data** and download a backup. It's one JSON file.
-- **Move invoices:** restore that file in another browser, or between this copy and the website. Restoring replaces what's there.
+- **Move your invoices:** download a backup, then open ABC.PDF somewhere else and restore it. This replaces any invoices already there.
 - **Keep the folder in one place:** some browsers tie saved data to the file's location, so back up before you move or rename it.
 
 ## Features
 
-- Draft, sent, and paid status for each invoice
-- Tax and discounts
-- USD, NZD, AUD, EUR, GBP, and CAD currencies
-- Markdown in notes
-- Your own footer and initials
-- White or black A4 PDFs
-- Dark and light mode (in the menu, or press `M`)
+- **Live preview:** see the A4 page as you type and update fields
+- **Saved defaults:** your details, currency, due date, and notes
+- **Status:** mark invoices as draft, sent, or paid
+- **Totals:** tax and discounts applied to the invoice
+- **Currencies:** USD, NZD, AUD, EUR, GBP, and CAD
+- **Notes:** Markdown for bold, lists, and links
+- **Footer:** your initials and contact details on every invoice
+- **PDF colour:** white or black
+- **Dark and light mode:** in the menu, or press `M`
 
 If an invoice uses characters Commit Mono doesn't have, such as Japanese, Export PDF opens the print window instead.
 
