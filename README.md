@@ -42,8 +42,6 @@ Invoices and settings are saved in your browser, on your device. There's no acco
 - **PDF colour:** white or black
 - **Dark and light mode:** in the menu, or press `M`
 
-If an invoice uses characters Commit Mono doesn't have, such as Japanese, Export PDF opens the print window instead.
-
 ## Files
 
 | File         | What it does                                  |
